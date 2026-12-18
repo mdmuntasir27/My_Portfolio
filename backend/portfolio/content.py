@@ -18,7 +18,7 @@ CONTENT: dict[str, object] = {
     "profile": {
         "name": "Mohammad Muntasir Haque",
         "monogram": "MH",
-        "headline": "Computer Science & Engineering | Lecturer Candidate | Software Developer",
+        "headline": "Computer Science & Engineering | Lecturer/Contractual Lecturer/RA/TA Candidate | Software Developer",
         "intro": (
             "CSE graduate from BRAC University (CGPA 3.95/4.00) and M.Sc. in CSE "
             "student at MIST, combining undergraduate teaching support, machine "

@@ -24,7 +24,8 @@ function portfolioSeoPlugin(): Plugin {
   const siteUrl = getSiteUrl();
   const allowIndex = isIndexingAllowed();
 
-  const title = 'Mohammad Muntasir Haque — CSE | Lecturer Candidate | Software Developer';
+  const title =
+    'Mohammad Muntasir Haque — CSE | Lecturer/Contractual Lecturer/RA/TA Candidate | Software Developer';
   const description =
     'Academic and software engineering portfolio of Mohammad Muntasir Haque. B.Sc. CSE (BRAC University, CGPA 3.95/4.00), M.Sc. CSE (MIST), CSE110 Student Tutor, ML research, and full-stack software development.';
   const ogImageUrl = `${siteUrl}/og-image.png`;
@@ -125,7 +126,7 @@ function portfolioSeoPlugin(): Plugin {
           attrs: {
             property: 'og:image:alt',
             content:
-              'Mohammad Muntasir Haque — Computer Science & Engineering | Lecturer Candidate | Software Developer',
+              'Mohammad Muntasir Haque — Computer Science & Engineering | Lecturer/Contractual Lecturer/RA/TA Candidate | Software Developer',
           },
           injectTo: 'head' as const,
         },
